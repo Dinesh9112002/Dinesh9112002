@@ -4,6 +4,10 @@
 &#x20; 🚀 Java Backend Developer | Spring Boot | REST APIs | SQL
 \</h3>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Dinesh9112002/Dinesh9112002/output/github-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
+</p>
+
 \<p align="center">   \<i>Building scalable applications • Solving problems • Learning every day\</i> \</p>
 
 \<p align="center">   \<a href="[https://github.com/Dinesh9112002](https://github.com/Dinesh9112002)">     \<img src="[https://komarev.com/ghpvc/?username=Dinesh9112002&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Dinesh9112002\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>   \</a>   \<img src="[https://img.shields.io/github/followers/Dinesh9112002?label=Followers&style=social](https://img.shields.io/github/followers/Dinesh9112002?label=Followers\&style=social)" alt="GitHub Followers"/> \</p>
